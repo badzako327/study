@@ -1,6 +1,6 @@
 // This worker only handles the application document, its manifest and icons.
 // Do not add runtime asset discovery. Authorizations, Drive, and user data bypass this cache.
-const revision = '70f91af2afbbe22e3c5e7996'
+const revision = '2e84d452f525c5f3cb6b26d2'
 const base = self.registration.scope
 const prefix = 'studyspace-' + encodeURIComponent(base) + ':'
 const label = prefix + revision
